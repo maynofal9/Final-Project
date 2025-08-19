@@ -1,0 +1,104 @@
+.contact{
+    padding: 0 70px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    .item{
+        display: flex;
+        gap: 8px;
+        button{
+            color: white;
+            width: 62px;
+            height: 56px;
+            border: none;
+            border-radius: 3px;
+            background-color: var(--base-color);
+          
+        }
+        .title{
+            color: gray;
+        }
+    }
+    .k{
+        width: 386.58px;
+height:104px ;
+border-radius: 8px;
+
+    }
+    .typogra{
+        color: var(--base-color);
+    }
+    span{
+           color: var(--base-color);
+           font-weight: 600;
+           font-size: 40px;  
+    }
+    .container{
+        display: flex;
+          align-items: center;
+          justify-content: space-between;
+        form{
+
+      display: flex;
+      flex-direction: column;
+        .first{
+            display: flex;
+input{
+           max-width: 375.58px;
+height:56px ;
+border:0.3px solid gray;
+border-radius: 8px;
+}
+        }
+    .send{
+        width: 200px;
+        height: 50px;
+        background-color: var(--base-color);
+        color: white;
+        border: none;
+        border-radius: 8px;
+    }
+textarea{
+    height: 100px;
+}}
+        input{
+         
+height:56px;
+border:0.3px solid gray;
+border-radius: 8px;
+        }
+    }
+}
+
+@media screen and (max-width:992px) {
+
+
+.contact{
+    padding: 0 20px;
+       .k{
+        min-width: 310px;}
+.container{
+ display: block;
+form{
+      display: flex;
+     flex-direction: column;
+     gap: 30px;
+    .first{
+         display: flex;
+         flex-direction: column;
+         gap: 30px;
+        input{
+           min-width: 310px; 
+        }
+    }
+ textarea{
+    height: 100px;
+}
+}
+ input , textarea {
+ max-width:310px;}
+}
+}
+
+}

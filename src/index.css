@@ -1,0 +1,47 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+:root{
+--base-color:rgba(12, 150, 226, 1)
+}
+body {
+
+    cursor: pointer;
+}
+
+.contener.dark{
+    background: black;
+}
+.footer.dark{
+       border-top: 1px solid white;
+    margin-top: 0;
+}
+.nav.dark {
+    background-color: black;
+    color: white;
+ul{
+    a{
+        color: white;
+    }
+}
+           .active{
+color: rgba(88, 63, 188, 1);
+        }
+}
+
+
+
+.dark {
+ 
+    background-color: black;
+    color: white;
+    input , textarea{
+        background-color: black;
+        color: white;
+    }
+}
+body, html {
+  overflow-x: hidden;
+}

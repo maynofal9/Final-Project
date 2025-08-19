@@ -1,0 +1,51 @@
+.best {
+  padding: 0 70px;
+  position: relative;
+  overflow: hidden; 
+  .button{
+    display: flex;
+    gap: 10px;
+   margin-left: 90%;
+    button{
+    
+      width: 35px;
+      height: 35px;
+      border-radius: 100px;
+      border-color: var(--base-color);
+
+    }
+    button:hover{
+           
+      background-color: var(--base-color);
+    }
+  }
+  .details{
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+.best .sliders {
+  display: flex;
+
+  gap: 32px;
+  transition: transform 0.3s ease-in-out; /* Smooth transition */
+  margin-top: 100px;
+  width: fit-content; /* Allow slider to adjust to the width of slides */
+}
+
+.best .slide {
+    max-width: 370px; /* Minimum width for responsiveness */
+    flex-shrink: 0; /* Prevents slides from shrinking below min-width */
+}
+
+.best .slide img {
+  max-width: 100%;
+  height: auto;
+}
+@media screen and (max-width:992px) {
+  .best{
+  padding: 0 20px;}
+  .best .slide {
+    min-width: 300px; }
+}
